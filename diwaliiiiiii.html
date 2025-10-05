@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Diwali Greetings</title>
+    <style>
+        body {
+            background-color: #282c34;
+            color: white;
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            font-size: 3em;
+            color: #ffcc00;
+        }
+        .fireworks {
+            position: relative;
+            display: inline-block;
+            animation: explode 1s ease forwards;
+        }
+        .phatake {
+            color: red;
+            font-size: 2em;
+            animation: blink 4s infinite;
+        }
+        .phuljhadi {
+            color: yellow;
+            font-size: 2em;
+        }
+        @keyframes explode {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.5); }
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Happy Diwali!</h1>
+    <div class="fireworks">
+        <span class="phatake">💥</span>
+        <span class="phuljhadi">💥</span>
+        <span class="phatake">✨</span>
+        <span class="phuljhadi">💥</span>
+        <span class="phuljhadi">💥</span>
+    </div>
+    <p>🌼 Happy Diwali! 🌼<br><br><br>
+
+        Wishing you a festival filled with joy, love, and light. May your home be blessed with happiness and prosperity.
+        
+        </p>
+
+    <script>
+        // Optional: Add sound or more animations
+        const fireworks = document.querySelector('.fireworks');
+
+        setInterval(() => {
+            const newPhatake = document.createElement('span');
+            newPhatake.classList.add('phatake');
+            newPhatake.innerText = '💥';
+            fireworks.appendChild(newPhatake);
+            setTimeout(() => newPhatake.remove(), 1000);
+        }, 1000);
+    </script>
+</body>
+</html>
